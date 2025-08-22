@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+setup.py
+sshsync/__init__.py
+sshsync/main.py
+sshsync.egg-info/PKG-INFO
+sshsync.egg-info/SOURCES.txt
+sshsync.egg-info/dependency_links.txt
+sshsync.egg-info/entry_points.txt
+sshsync.egg-info/top_level.txt

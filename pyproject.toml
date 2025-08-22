@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sshsync"                     # package name -> pip install sshsync
+version = "0.1.0"                    # start with 0.1.0
+description = "A Tkinter-based SSH backup tool with rsync"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+  { name="Your Name", email="you@example.com" }
+]
+requires-python = ">=3.7"
+
+# dependencies that pip should install (tkinter not always via pip, so warn users in README)
+dependencies = [
+]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/sshsync"
+Issues = "https://github.com/yourusername/sshsync/issues"
+
+[project.scripts]
+sshsync = "sshsync.main:main"

@@ -1,0 +1,39 @@
+Metadata-Version: 2.4
+Name: sshsync
+Version: 0.1.0
+Summary: A Tkinter-based SSH backup tool with rsync
+Home-page: https://github.com/s7ww/sshbacksync
+Author: Your Name
+Author-email: Your Name <you@example.com>
+License: MIT
+Project-URL: Homepage, https://github.com/yourusername/sshsync
+Project-URL: Issues, https://github.com/yourusername/sshsync/issues
+Requires-Python: >=3.6
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Dynamic: author
+Dynamic: home-page
+Dynamic: license-file
+Dynamic: requires-python
+
+# sshsync
+
+`sshsync` is a simple Python tool to synchronize files between a local machine and a remote server over SSH/SCP.  
+It provides an easy-to-use CLI command `sshsync` for uploading, downloading, and syncing files.
+
+---
+
+## Features
+- Upload files to a remote server
+- Download files from a remote server
+- Simple CLI usage with `sshsync`
+- Works with any server accessible via SSH
+
+---
+
+## Installation
+
+You can install it directly using pip:
+
+```bash
+pip install sshsync
